@@ -1,0 +1,175 @@
+
+/* Mengatur halaman */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background-color:rgb(199, 255, 255) ;
+    background-image: url(649996158700110369.jpg);
+}
+
+/* Navbar */
+.navbar {
+    background-color: rgb(199, 255, 255);
+    width: 100%;
+    padding: 10px 0;
+
+}
+
+/* Daftar menu */
+.nav {
+    list-style: none;
+    margin: 0;
+    padding: 10px 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 25px;
+}
+
+/* Setiap menu */
+.nav li {
+    position: relative;
+    align-items: center;
+    display: flex;
+}
+
+/* Link navbar */
+.nav li a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 7px;
+    color: white;
+    text-align: center;
+    padding: 8px 12px;
+    text-decoration: none;
+    border-radius: 5px;
+    transition: 0.5s;
+}
+
+.nav li{
+    transition: 0.5s;
+}
+
+/* Ukuran gambar navbar */
+.nav li a img {
+    width: auto;
+    height: 55px;
+    max-width: none;
+    object-fit: contain;
+    border-radius: 15px;
+}
+/* Efek hover */
+.nav li:hover{
+    background-color: rgba(255, 227, 241, 0.783);
+    color: white;
+    border-radius: 15px;
+    border: double rgb(208, 42, 119);
+    transform: scale(1.1);
+}
+
+/* Dropdown */
+.dropdown {
+    position: relative;
+}
+
+/* Isi dropdown */
+.cont {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    background-color: rgb(99, 232, 255);
+    min-width: 220px;
+    box-shadow: 0 3px 8px rgb(0, 58, 78);
+    z-index: 10;
+    border-radius: 20px;
+    transition: 0.1s;
+    border:solid rgb(0, 122, 152) 2px ;
+}
+
+/* Link dalam dropdown */
+.cont a {
+    color: white;
+    padding: 12px 16px;
+    display: block;
+    text-align: left;
+    font-family: s;
+}
+
+.cont1,.cont2, .cont3{
+    transition: 0.5s;
+    border-bottom: 1px solid rgb(255, 255, 255);
+    border-width: 1px;
+}
+
+@font-face {
+    font-family: s;
+    src: url(Galindo-Regular.ttf);
+}
+
+.cont1:hover, .cont2:hover, .cont3:hover{
+    background-color: #00f2f2;
+    border-radius: 20px;
+    transform: scale(0.85);
+}
+
+/* Menampilkan dropdown */
+.dropdown:hover .cont {
+    display: block;
+}
+.up{
+    display: flex;
+    margin: 50px;
+    padding: 20px;
+}
+
+.up h1{
+    color: #f20099;
+    --webkit-text-stroke: 2pt #008c91;
+    paint-order: stroke fill;
+}
+
+.bilimg,.bilimg1{
+    background-image: linear-gradient(rgb(234, 254, 255),rgb(245, 220, 230));
+    text-align: center;
+    width: auto;
+    height: 350px;
+    padding-top: 10px;
+    padding: 10px;
+    padding-bottom: 25px;
+    border: #000000 1px solid;
+    transition: 0.4s;
+    box-shadow: 1px 1px 1px 1px black;
+}
+
+.bilimg{
+    rotate: -2deg;
+}
+
+.kerj{
+    text-align: center;
+    font-size: 12pt;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.bilimg1{
+    rotate: 2deg;
+}
+
+.bilimg:hover,.bilimg1:hover{
+    rotate: 0deg;
+    scale: 1.03;
+    box-shadow: 3px 3px 3px 3px black;
+}
+
+.info{
+    background-color: #85f7ff;
+    border-radius: 40px;
+    width: 800px;
+    margin: 30px;
+    padding: 20px;
+    text-align: justify;
+    color: #f20099;
+}

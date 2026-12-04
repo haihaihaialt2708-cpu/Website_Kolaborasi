@@ -1,0 +1,353 @@
+
+/* Mengatur halaman */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background-color:rgb(199, 255, 255) ;
+    background-image: url(649996158700110369.jpg);
+}
+
+/* Navbar */
+.navbar {
+    background-color: rgb(199, 255, 255);
+    width: 100%;
+    padding: 10px 0;
+
+}
+
+/* Daftar menu */
+.nav {
+    list-style: none;
+    margin: 0;
+    padding: 10px 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 25px;
+}
+
+/* Setiap menu */
+.nav li {
+    position: relative;
+    align-items: center;
+    display: flex;
+}
+
+/* Link navbar */
+.nav li a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 7px;
+    color: white;
+    text-align: center;
+    padding: 8px 12px;
+    text-decoration: none;
+    border-radius: 5px;
+    transition: 0.5s;
+}
+
+.nav li{
+    transition: 0.5s;
+}
+
+/* Ukuran gambar navbar */
+.nav li a img {
+    width: auto;
+    height: 55px;
+    max-width: none;
+    object-fit: contain;
+    border-radius: 15px;
+}
+/* Efek hover */
+.nav li:hover{
+    background-color: rgba(255, 227, 241, 0.783);
+    color: white;
+    border-radius: 15px;
+    border: double rgb(208, 42, 119);
+    transform: scale(1.1);
+}
+
+/* Dropdown */
+.dropdown {
+    position: relative;
+}
+
+/* Isi dropdown */
+.cont {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    background-color: rgb(99, 232, 255);
+    min-width: 220px;
+    box-shadow: 0 3px 8px rgb(0, 58, 78);
+    z-index: 10;
+    border-radius: 20px;
+    transition: 0.1s;
+    border:solid rgb(0, 122, 152) 2px ;
+}
+
+/* Link dalam dropdown */
+.cont a {
+    color: white;
+    padding: 12px 16px;
+    display: block;
+    text-align: left;
+    font-family: s;
+}
+
+.cont1,.cont2, .cont3{
+    transition: 0.5s;
+    border-bottom: 1px solid rgb(255, 255, 255);
+    border-width: 1px;
+}
+
+@font-face {
+    font-family: s;
+    src: url(Galindo-Regular.ttf);
+}
+
+.cont1:hover, .cont2:hover, .cont3:hover{
+    background-color: #00f2f2;
+    border-radius: 20px;
+    transform: scale(0.85);
+}
+
+/* Menampilkan dropdown */
+.dropdown:hover .cont {
+    display: block;
+}
+
+/* Gambar header */
+header {
+    width: 100%;
+    margin: 0;
+    padding: 0;
+}
+
+header img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+/* Tampilan layar kecil */
+@media screen and (max-width: 700px) {
+    .nav {
+        flex-wrap: wrap;
+        justify-content: center;
+        padding: 5px;
+        gap: 3px;
+    }
+
+    .nav li a {
+        padding: 8px;
+        font-size: 12px;
+    }
+
+    .nav li a img {
+        height: 24px;
+    }
+}
+
+header{
+    border: solid rgb(255, 194, 228) 5px;
+}
+
+.cont a{
+    font-family: 2september;
+}
+
+@font-face {
+    font-family: 2september;
+    src: url(2\ September.ttf);
+      font-weight: normal;
+    font-style: normal;
+}
+
+.imgs{
+    width: 30%;
+    height: auto;
+    background-color: #ffd5ed;
+    border: solid #008080;
+    border-radius: 20px;
+        align-items: center;
+        text-align: center;
+}
+
+.imgs h4{
+    text-align: center;
+    font-family: jack;
+}
+
+@font-face {
+    font-family: jack;
+    src: url(Jack\ in\ the\ Box.ttf);
+}
+
+.imgs h2{
+    text-align: center;
+    font-family: heartsome;
+    font-size: 30pt;
+    color: rgb(255, 139, 218);
+    background-color: #b0ffff;
+    width: 90%;
+    -webkit-text-stroke: 2pt rgb(195, 0, 114);
+    paint-order: stroke fill;
+    border-top: double #008080 3px;
+    border-bottom: double teal 3px;
+    border-right: double teal 3px;
+    border-radius: 0px 10px 10px 0px;
+      background-image: linear-gradient(rgb(133, 255, 245), rgb(234, 255, 254));
+}
+
+@font-face {
+    font-family: heartsome;
+    src: url(DK\ Jambo.otf);
+}
+
+.semuanya {
+    display: flex;
+    margin: 20px;
+    gap: 30px;
+    text-align: center;
+    align-items: flex-start;
+}
+
+.salam{
+    padding: 10px
+}
+
+@font-face {
+    font-family: bead;
+    src: url(Hanged\ Letters.ttf);
+}
+
+.info{
+    width: 60%;
+}
+
+.salam h1{
+    font-size: 40pt;
+    color: #ff4fb3;
+    -webkit-text-stroke: 2pt #910052;
+    paint-order: stroke fill;
+    font-family: bead;
+}
+
+
+
+.imgs h4{
+    font-size: 18pt;
+    color: rgb(181, 254, 255);
+    -webkit-text-stroke: 5pt #3ecdcb;
+    text-shadow: black 100% 10px;
+    paint-order: stroke fill;
+    padding: 0px;
+    margin: 10px;
+    background-image: url(pink\ straps.jpg);
+    box-shadow: black 10px;
+    border: 3px rgb(0, 196, 196) solid;
+}
+
+.imgs img{
+    width: 100px;
+    height: 100px;
+    border-radius: 10%;
+    transition: 0.5s;
+    border: rgb(168, 0, 84) solid 2px;
+    padding: 5px;
+    background-color: #00f2f271;
+}
+
+.imgs img:hover{
+    transform: scale(1.1);
+    translate: 25px;
+}
+
+.infobox1 p{
+    font-family: nyx;
+    font-size: 17px;
+    color: #be006c;
+    text-align: justify;
+}
+
+.infobox1 h3{
+    color: #750042;
+     -webkit-text-stroke: 4pt rgb(255, 115, 199);
+    paint-order: stroke fill;
+    font-family: bab;
+    font-size: 23pt;
+}
+
+@font-face {
+    font-family: bab;
+    src: url(DK\ Jambo.otf);
+}
+
+.infobox1{
+     background-image:linear-gradient(#e3ffff,#b5ffff);
+     width: 750px;
+     padding: 15px;
+     border-radius: 20px;
+     border: double rgb(201, 64, 167) 7px;
+}
+
+@font-face {
+    font-family: nyx;
+    src: url(Problem-Child.otf);
+}
+
+.infobox2{
+    background-image: linear-gradient(to left,rgb(255, 226, 248), rgb(255, 185, 232));
+    border: rgb(0, 255, 255) solid 3px;
+    padding: 10px;
+    margin: 25px;
+    border-radius: 60px;
+    translate: -150px;
+}
+
+.infobox2 li {
+  background-image: linear-gradient(to bottom, rgb(0, 255, 238), rgb(142, 255, 247));
+  padding: 10px;
+  border-radius: 10px;
+  margin: 15px;
+  border: 2px double rgb(212, 67, 162);
+  transition: transform 0.75s ease;
+  color: #008a8a;
+  font-family: nyx;
+}
+
+.infobox2 p {
+  opacity: 0;
+  visibility: hidden;
+  max-height: 0;
+  margin: 0;
+  overflow: hidden;
+  transition: opacity 0.75s ease, max-height 0.6s ease;
+  font-family: nyx ;
+}
+
+.infobox2 h2{
+    color: rgb(197, 41, 160);
+}
+
+.infobox2 li:hover {
+  transform: translateX(10px);
+}
+.infobox2 h2{
+    font-family: la;
+}
+@font-face {
+    font-family: la;
+    src: url(soopafre.ttf);
+}
+
+.infobox2 li:hover p {
+  opacity: 1;
+  visibility: visible;
+  max-height: 200px; /* Adjust based on your text length */
+  margin-top: 8px;
+}

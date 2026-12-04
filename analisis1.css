@@ -1,0 +1,315 @@
+/* Mengatur halaman */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background-color: rgb(199, 255, 255);
+    background-image: url(649996158700110369.jpg);
+}
+
+/* Navbar */
+.navbar {
+    background-color: rgb(199, 255, 255);
+    width: 100%;
+    padding: 10px 0;
+}
+
+/* Daftar menu */
+.nav {
+    list-style: none;
+    margin: 0;
+    padding: 10px 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 25px;
+}
+
+/* Setiap menu */
+.nav li {
+    position: relative;
+    display: flex;
+    align-items: center;
+    transition: 0.5s;
+}
+
+/* Link navbar */
+.nav li a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 7px;
+    color: white;
+    text-align: center;
+    padding: 8px 12px;
+    text-decoration: none;
+    border-radius: 5px;
+    transition: 0.5s;
+}
+
+/* Ukuran gambar navbar */
+.nav li a img {
+    width: auto;
+    height: 55px;
+    max-width: none;
+    object-fit: contain;
+    border-radius: 15px;
+}
+
+/* Efek hover */
+.nav li:hover {
+    background-color: rgba(255, 227, 241, 0.783);
+    color: white;
+    border-radius: 15px;
+    border: double rgb(208, 42, 119);
+    transform: scale(1.1);
+}
+
+/* Dropdown */
+.dropdown {
+    position: relative;
+}
+
+/* Isi dropdown */
+.cont {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    background-color: rgb(99, 232, 255);
+    min-width: 220px;
+    box-shadow: 0 3px 8px rgb(0, 58, 78);
+    z-index: 10;
+    border-radius: 20px;
+    transition: 0.1s;
+    border: solid rgb(0, 122, 152) 2px;
+}
+
+/* Link dalam dropdown */
+.cont a {
+    color: white;
+    padding: 12px 16px;
+    display: block;
+    text-align: left;
+    font-family: s;
+}
+
+.cont1,
+.cont2,
+.cont3 {
+    transition: 0.5s;
+    border-bottom: 1px solid rgb(255, 255, 255);
+}
+
+@font-face {
+    font-family: s;
+    src: url(Galindo-Regular.ttf);
+}
+
+.cont1:hover,
+.cont2:hover,
+.cont3:hover {
+    background-color: #00f2f2;
+    border-radius: 20px;
+    transform: scale(0.85);
+}
+
+/* Menampilkan dropdown */
+.dropdown:hover .cont {
+    display: block;
+}
+
+h1 {
+    text-align: center;
+    margin: 50px;
+    font-size: 43pt;
+    height: 70px;
+    width: 400px;
+    background-color: #ff009d;
+    color: rgb(0, 251, 255);
+    justify-content: center;
+    border-radius: 100px;
+    font-family: le;
+}
+
+@font-face {
+    font-family: le;
+    src: url(BabelSans.ttf);
+}
+.poster img{
+    width: 400px;
+    height: 600px;
+}
+
+.poster {
+    position: relative;
+    overflow: hidden;
+    cursor: pointer;
+    width: 500px;
+    max-width: 90%;
+    margin: 20px auto;
+}
+
+.poster::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 50%;
+    height: 100%;
+    background: linear-gradient(
+        to right,
+        rgba(255, 255, 255, 0) 0%,
+        rgba(255, 255, 255, 0.5) 50%,
+        rgba(255, 255, 255, 0) 100%
+    );
+    transform: skewX(-20deg);
+    transition: left 0.6s ease;
+    pointer-events: none;
+}
+
+.poster:hover::before {
+    left: 150%;
+}
+
+.posteranalisis{
+    gap: 80px;
+    padding: 30px;
+}
+.isitarget{
+    display: flex;
+    width: 70%;
+    gap: 100px;
+}
+
+
+
+.target2,.target1{
+    background-color: rgb(91, 247, 255);
+    transition: 0.2s;
+    border: 2px solid rgb(0, 251, 255);
+    border-radius: 20px;
+    color: rgb(108, 0, 99);
+    padding: 30px;
+    width: 300px;
+}
+
+
+.pengertian h2{
+    margin: 30px;
+    color: rgb(255, 126, 221);
+    background-color: rgb(28, 255, 251);
+    width: auto;
+    padding: 10px;
+    border-radius: 35px;
+    transition: 0.5s;
+    font-family: q;
+}
+
+.pengertian h2:hover{
+    scale: 1.1;
+    color: rgb(255, 30, 188);
+}
+
+.target2:hover,.target1:hover{
+transform: translateY(-20px);
+background-color: rgb(255, 131, 218);
+translate: 20px;
+rotate: 2px;
+}
+
+
+
+.pengertian{
+    background-color: #ff1aa7;
+    padding: 15px;
+    width: 650px;
+    border: 2px solid #d20081;
+    transition: 0.3s ease-in-out;
+}
+
+.pengertian:hover{
+    background-color: #ff67c5;
+}
+
+.target h2{
+    color: #00e1e1;
+    -webkit-text-stroke: 2pt #b60064;
+    paint-order: stroke fill;
+    font-size: 35pt;
+    font-family: q;
+    padding: 10px;
+}
+
+.kasus h2{
+    background-color: #ff22b9;
+    border: #00cddf 5px solid;
+    color: #00fff7;
+    padding: 10px;
+    width: 800px;
+    transition: 1s;
+    font-family: q;
+}
+
+.kasus{
+    width: 1000px;
+    margin: 70px;
+}
+
+.kasus h2:hover{
+    transform:skew(10deg);
+    rotate: 2deg;
+}
+
+.bentuk, .faktor, .dampak{
+    width: 900px;
+    padding: 30px;
+    margin: 20px;
+    text-align: justify;
+}
+
+.bentuk h2, .faktor h2, .dampak h2{
+    background-image: linear-gradient(rgb(0, 238, 255),rgb(255, 54, 164));
+    padding: 10px;
+    color: #dbfeff;
+    text-align: center;
+    width: 900px;
+    border-radius: 30px;
+    border: #ff36b2 2px solid;
+    font-family: q;
+}
+
+
+@font-face {
+    font-family: q;
+    src: url(BabelSans.ttf);
+}
+
+.bentuk p, .faktor p, .dampak p{ background-color: #94fffb;
+    padding: 16px;
+    color: #ff009d;
+    border-radius: 25px;
+    font-family:la ;
+}
+
+@font-face {
+    font-family: la;
+    src: url(Problem-Child.otf);
+}
+
+
+.kesimpulan{
+    background-color: #ff41b0;
+    padding: 10px;
+    border-radius: 30px;
+}
+
+.kesimpulan p{
+    font-family: la;
+    color: #00f2f2;
+}
+
+.kesimpulan h2{
+    font-family: q;
+    color: #00fff7;
+}
