@@ -1,0 +1,250 @@
+
+/* Mengatur halaman */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background-color:rgb(199, 255, 255) ;
+    background-image: url(649996158700110369.jpg);
+}
+
+/* Navbar */
+.navbar {
+    background-color: rgb(199, 255, 255);
+    width: 100%;
+    padding: 10px 0;
+
+}
+
+/* Daftar menu */
+.nav {
+    list-style: none;
+    margin: 0;
+    padding: 10px 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 25px;
+}
+
+/* Setiap menu */
+.nav li {
+    position: relative;
+    align-items: center;
+    display: flex;
+}
+
+/* Link navbar */
+.nav li a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 7px;
+    color: white;
+    text-align: center;
+    padding: 8px 12px;
+    text-decoration: none;
+    border-radius: 5px;
+    transition: 0.5s;
+}
+
+.nav li{
+    transition: 0.5s;
+}
+
+/* Ukuran gambar navbar */
+.nav li a img {
+    width: auto;
+    height: 55px;
+    max-width: none;
+    object-fit: contain;
+    border-radius: 15px;
+}
+/* Efek hover */
+.nav li:hover{
+    background-color: rgba(255, 227, 241, 0.783);
+    color: white;
+    border-radius: 15px;
+    border: double rgb(208, 42, 119);
+    transform: scale(1.1);
+}
+
+/* Dropdown */
+.dropdown {
+    position: relative;
+}
+
+/* Isi dropdown */
+.cont {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    background-color: rgb(99, 232, 255);
+    min-width: 220px;
+    box-shadow: 0 3px 8px rgb(0, 58, 78);
+    z-index: 10;
+    border-radius: 20px;
+    transition: 0.1s;
+    border:solid rgb(0, 122, 152) 2px ;
+}
+
+/* Link dalam dropdown */
+.cont a {
+    color: white;
+    padding: 12px 16px;
+    display: block;
+    text-align: left;
+    font-family: s;
+}
+
+.cont1,.cont2, .cont3{
+    transition: 0.5s;
+    border-bottom: 1px solid rgb(255, 255, 255);
+    border-width: 1px;
+}
+
+@font-face {
+    font-family: s;
+    src: url(Galindo-Regular.ttf);
+}
+
+.cont1:hover, .cont2:hover, .cont3:hover{
+    background-color: #00f2f2;
+    border-radius: 20px;
+    transform: scale(0.85);
+}
+
+/* Menampilkan dropdown */
+.dropdown:hover .cont {
+    display: block;
+}
+
+.headup {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    margin: 80px;
+}
+
+.headup img {
+    width: 300px;
+    height: 300px;
+    object-fit: contain;
+}
+
+.headup video {
+    width: 450px;
+    height: 300px;
+    object-fit: cover;
+    margin: 0;
+}
+
+.info1{
+    display: flex;
+    padding: 10px;
+    margin: 20px;
+    gap: 30px;
+    background-color: rgba(103, 255, 245, 0.664);
+    border: #00f2f2 solid 3px;
+}
+
+.kondisi,.penyebab,.dampak,.solusi,.Pihak,.jawabananalisis{
+    background-color: rgb(255, 106, 193);
+    color: #00f2f2;
+    padding: 10px;
+    height: auto;
+    transition: 0.4s;
+    width: 200px;
+}
+
+.permasalahan h2,.keterkaitan h2,.pancasila h2{
+    background-color: #ff3999;
+    border: #e6006f 2px solid;
+    color: #56ffff;
+    width: 350px;
+    padding: 15px;
+}
+
+.kondisi:hover,.penyebab:hover,.dampak:hover,.solusi:hover,.Pihak:hover,.jawabananalisis:hover{
+    background-color: rgb(0, 255, 242);
+    color: #f20075;
+    border: rgb(0, 211, 211) 5px solid;
+}
+
+.bilateral{
+    width: 900px;
+    margin: 50px;
+    padding: 30px;
+    background-color:#5cffff;
+    border-radius: 30px;
+    border: #ff1d8a 2px solid;
+    text-align: left;
+    transition: 0.5s;
+}
+
+.bilateral h3{
+    color: rgb(255, 82, 200);
+}
+
+.bilateral p{
+    color: #e6006f;
+}
+
+.bilateral:hover{
+    translate: 20px;
+    transform: translateY(-15px);
+    box-shadow: 0px 0px 5px 10px#00dbdb;
+}
+
+.pancasila{
+    width: 900px;
+    padding: 10px;
+    background-color: rgba(255, 0, 162, 0.443);
+    margin: 20px;
+    transition: 0.3s;
+}
+
+p{
+    font-family: nyx}
+
+h2{
+    font-family: aa;
+}
+
+@font-face {
+    font-family: aa;
+    src: url( Inmyc___.ttf);
+}
+
+h3,h4{
+    font-family: ba;
+}
+
+@font-face {
+    font-family: ba;
+    src: url(RASCAL__.TTF);
+}
+
+@font-face {
+    font-family: nyx;
+    src: url(Problem-Child.otf);
+}
+
+.pancasila p{
+    width: 800px;
+    padding: 15px;
+    background-color: #5cffff;
+    color: #e6006f;
+    border-radius: 20px;
+    transition: 0.14s;
+}
+
+.pancasila:hover{
+    scale: 0.93;
+}
+.pancasila p:hover{
+    border: #f20075 2px solid;
+}
+
